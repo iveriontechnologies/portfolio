@@ -10,11 +10,7 @@ const router = createBrowserRouter([
     path: "/",
     element: <PublicLayout />,
     errorElement: <NotFoundPage />,
-    children: [
-      { index: true, element: <HomePage /> },
-      { path: "/about", element: <AboutPage /> },
-      { path: "/projects", element: <ProjectPage /> },
-    ],
+    children: [{ index: true, element: <HomePage /> }],
   },
 ]);
 

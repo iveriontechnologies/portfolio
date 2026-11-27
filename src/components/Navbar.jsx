@@ -29,6 +29,20 @@ const Navbar = ({ activeSection, setActiveSection }) => {
         >
           <SiGithub size={24} />
         </a>
+        <a
+          href="https://github.com/iveriontechnologies"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="GitHub"
+          className="
+            text-muted-foreground
+            transition-colors
+            duration-300
+            hover:text-[var(--color-accent)]
+          "
+        >
+          <SiGithub size={24} />
+        </a>
 
         <a
           href="https://www.linkedin.com/in/israel-ahunanya-259513300"
